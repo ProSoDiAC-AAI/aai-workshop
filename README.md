@@ -1,6 +1,6 @@
 # Agentic AI workshop: lab material
 
-Hands-on labs for the Agentic AI workshop (University of Messina, 2026). Scenario: **Northwind Pay**, a fictional digital-payments company, and its Fraud & Security Operations (FSO) team. You build, run, attack and defend AI agents on **synthetic** data: customer fraud reports, security logs, a payment ledger, an investigation case and a policy corpus.
+Hands-on labs for the Agentic AI workshop. Scenario: **Northwind Pay**, a fictional digital-payments company, and its Fraud & Security Operations (FSO) team. You build, run, attack and defend AI agents on **synthetic** data: customer fraud reports, security logs, a payment ledger, an investigation case and a policy corpus.
 
 Rule throughout: a human verifies every output, and AI output is never evidence by itself.
 
