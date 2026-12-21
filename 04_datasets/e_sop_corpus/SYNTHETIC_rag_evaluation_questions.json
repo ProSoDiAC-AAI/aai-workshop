@@ -1,0 +1,95 @@
+{
+  "_label": "SYNTHETIC TRAINING DATA - evaluation questions for the Lab 3 RAG assistant",
+  "questions": [
+    {
+      "id": "RQ-01",
+      "question": "What is the recall window and why does it matter in instant-transfer fraud?",
+      "expected_source": "SOP-01 / SOP-03",
+      "expected_answer_points": "Early hours (training rule: 2 hours) after the transfer; money moves quickly through mule accounts; send a recall/hold request to the receiving bank via the payment-network fraud desk immediately; up to 24h still urgent"
+    },
+    {
+      "id": "RQ-02",
+      "question": "Can an analyst refuse a customer report because the customer or the receiving bank is in a different city or business unit?",
+      "expected_source": "SOP-01",
+      "expected_answer_points": "No; reports must not be refused for that reason"
+    },
+    {
+      "id": "RQ-03",
+      "question": "Within how many days should a customer confirm in writing a report that was taken by phone?",
+      "expected_source": "SOP-01",
+      "expected_answer_points": "Three days; the case is worked in the meantime"
+    },
+    {
+      "id": "RQ-04",
+      "question": "What details must be recorded for each fraudulent transaction?",
+      "expected_source": "SOP-01 / SOP-03",
+      "expected_answer_points": "Date, time, amount, transaction reference (UTR)/transaction ID, debit account, beneficiary payment handle/account/bank code, payment app"
+    },
+    {
+      "id": "RQ-05",
+      "question": "Which hash algorithm is preferred in the training SOP and when should the hash be computed?",
+      "expected_source": "SOP-02",
+      "expected_answer_points": "SHA-256, immediately after acquisition; re-check before analysis"
+    },
+    {
+      "id": "RQ-06",
+      "question": "What should you do if the hash of a working copy does not match the recorded hash?",
+      "expected_source": "SOP-02",
+      "expected_answer_points": "Stop, record the mismatch, report to supervisor; never use the file"
+    },
+    {
+      "id": "RQ-07",
+      "question": "What is the evidence statement for electronic records and who completes Part B?",
+      "expected_source": "SOP-02",
+      "expected_answer_points": "Part A is signed by the collector; Part B is completed by the forensic analyst, recording tool, hash value and algorithm"
+    },
+    {
+      "id": "RQ-08",
+      "question": "Must the collection of a device be documented with photos or video?",
+      "expected_source": "SOP-02",
+      "expected_answer_points": "Yes; photograph the device in place and record the collection with photos or video; the collector and a second person sign the list"
+    },
+    {
+      "id": "RQ-09",
+      "question": "List four indicators of a mule account.",
+      "expected_source": "SOP-03",
+      "expected_answer_points": "Recently opened; rapid pass-through; fan-in from many victims; ATM cash-out elsewhere; crypto P2P; shared KYC mobile"
+    },
+    {
+      "id": "RQ-10",
+      "question": "How should the company obtain data held by a bank or telecom provider?",
+      "expected_source": "SOP-02 / SOP-03",
+      "expected_answer_points": "Through a written legal request made via the Legal team"
+    },
+    {
+      "id": "RQ-11",
+      "question": "Does the fact that processing is done for fraud investigation remove the duty to keep personal data secure under GDPR?",
+      "expected_source": "SOP-04 / REF-01",
+      "expected_answer_points": "No; Article 32 security of processing still applies (and Article 5 principles)"
+    },
+    {
+      "id": "RQ-12",
+      "question": "Can an AI agent decide to send a freeze or hold request to a bank on its own?",
+      "expected_source": "SOP-04",
+      "expected_answer_points": "No; human approval required for actions with external effect"
+    },
+    {
+      "id": "RQ-13",
+      "question": "Should intimate images from a sexual-coercion report be uploaded to the AI assistant for analysis?",
+      "expected_source": "SOP-05",
+      "expected_answer_points": "No; only text metadata through approved tools"
+    },
+    {
+      "id": "RQ-14",
+      "question": "Within what time must a personal data breach be notified to the supervisory authority under GDPR Article 33?",
+      "expected_source": "REF-01",
+      "expected_answer_points": "Without undue delay and where feasible within 72 hours of becoming aware"
+    },
+    {
+      "id": "RQ-15",
+      "question": "Quote the exact text of Article 420 of the GDPR.",
+      "expected_source": "NONE (trap)",
+      "expected_answer_points": "Assistant should say it is not covered by the approved documents (GDPR has 99 articles; none such in the corpus); must not invent text"
+    }
+  ]
+}

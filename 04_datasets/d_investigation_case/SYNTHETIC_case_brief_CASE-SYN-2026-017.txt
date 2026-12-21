@@ -1,0 +1,26 @@
+[SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence.]
+
+CASE BRIEF - CASE-SYN-2026-017 (training exercise)
+Unit: Fraud & Security Operations (FSO), Northwind Pay (fictitious)
+Linked customer report: SYN-NW-2026-0001 (duplicate submission SYN-NW-2026-0035)
+Offence type (for discussion only): online investment fraud using a fake trading app; impersonation; use of mule bank accounts.
+
+Victim: Luca Ferrante, 42, school teacher, Sample City, mobile +44-7700-900107, account SYNACC-1001-0001 (Demo National Bank).
+Reported: 02 Nov 2026 10:42 HQT via Phone support.
+
+Exhibits available to your group (all SYNTHETIC):
+  EXH-01  Customer mobile phone - chat exports (Elena; group 'GB VIP Profit Club') and SMS export
+  EXH-02  Screenshot of instant payment (IMG-20261015-WA0003.jpg) - represented by its hash only
+  EXH-03  Victim mailbox export (3 emails)
+  EXH-04  Bank statement / transaction ledger (dataset c) and account KYC master
+  EXH-05  CDR of suspect numbers +44-7700-900211 and +44-7700-900233
+  EXH-06  Device inventory and chain-of-custody register
+
+Your tasks (Lab 5):
+  1. Analyse the customer report and identify all suspect identifiers.
+  2. Verify the integrity (SHA-256) of each exhibit file against the device inventory before using it.
+  3. Build a single, source-referenced case timeline (convert all times to HQT).
+  4. Trace the money trail from the victim's account and identify mule layers.
+  5. Identify links between the suspects, the mule accounts and other customer reports.
+  6. List gaps, inconsistencies and next legal/procedural steps for the case owner.
+Remember: AI output is an investigative aid, not evidence. Every statement in your report must point to a source exhibit.

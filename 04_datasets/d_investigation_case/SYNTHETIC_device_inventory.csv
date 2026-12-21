@@ -1,0 +1,9 @@
+# SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence. | EXH-06 part 1
+exhibit_id,description_or_filename,type,hash_algorithm,recorded_hash_or_identifier,acquired_at_hqt,acquired_by,synthetic_flag
+EXH-01,"Customer mobile phone (Android), make 'SynthPhone X2', colour blue",Physical device (handed over by victim with written consent),n/a,IMEI SYN-IMEI-000000000000099,2026-11-02 13:30,Analyst R. Patel (fictitious),SYNTHETIC
+EXH-02,IMG-20261015-WA0003.jpg (payment screenshot),Image file from EXH-01,SHA-256,5f1c0d9a000000000000000000000000000000000000000000000000deadbeef,2026-11-03 15:10,Forensic analyst A. Khan (fictitious),SYNTHETIC
+EXH-01a,SYNTHETIC_chat_export_victim_elena.txt,Logical export file,SHA-256,59ee731da77bb709305be7111642f54810b1628da05124e130bf3fd6d0be4584,2026-11-03 15:10,Forensic analyst A. Khan (fictitious),SYNTHETIC
+EXH-01b,SYNTHETIC_chat_export_group_GB_VIP_Profit_Club.txt,Logical export file,SHA-256,9d7043d0e8f08f8f3d459c4dff78453766a1183d83b4debb8c0128995a443560,2026-11-03 15:10,Forensic analyst A. Khan (fictitious),SYNTHETIC
+EXH-01c,SYNTHETIC_sms_export_victim_phone.csv,Logical export file,SHA-256,e456783eccc5019427ab5fbc021c728112d6c9e848fe0e3a7b34ed2dc1787075,2026-11-03 15:10,Forensic analyst A. Khan (fictitious),SYNTHETIC
+EXH-03,SYNTHETIC_emails_victim_mailbox.txt,Logical export file,SHA-256,d3ab72f523df072b1a2b63fe03e6760a47e89422c4a23a6c611c4e90f0d880ff,2026-11-04 11:00,Forensic analyst A. Khan (fictitious),SYNTHETIC
+EXH-05,SYNTHETIC_cdr_suspect_numbers.csv,Logical export file,SHA-256,1fe8ae4b59d90268585dfd62129e7da65c622513c4fef57d7a2184b9813fa365,2026-11-04 11:00,Forensic analyst A. Khan (fictitious),SYNTHETIC

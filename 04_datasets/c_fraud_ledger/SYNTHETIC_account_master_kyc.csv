@@ -1,0 +1,27 @@
+# SYNTHETIC TRAINING DATA - fictitious accounts, payment handles, banks and persons. Not real transactions. Not evidence.
+account,holder_name,linked_handle,bank,branch_city,account_opened,kyc_mobile,synthetic_flag
+SYNACC-1001-0001,Luca Ferrante,lucaf42@demobank,Demo National Bank,Sample City,2009-06-12,+44-7700-900107,SYNTHETIC
+SYNACC-1001-0002,Sofia Marchetti,sofiam@demobank,Demo National Bank,Sample City,2012-03-02,+44-7700-900402,SYNTHETIC
+SYNACC-1001-0003,Andreas Keller,andreask@synthpay,Test Payments Bank,North Demo City,2019-01-20,+44-7700-900403,SYNTHETIC
+SYNACC-1001-0038,Karin Holm,karin.h@testpay,Sample Mutual Bank,North Demo City,2015-07-07,+44-7700-900438,SYNTHETIC
+SYNACC-1001-0034,Marcus Hale,marcush@demobank,Demo National Bank,Sample City,2011-11-11,+44-7700-900434,SYNTHETIC
+SYNACC-2001-0101,Dario Neri,goldenbull.desk@synthpay,Sample Mutual Bank,Demo-pur,2026-09-03,+44-7700-900301,SYNTHETIC
+SYNACC-2002-0202,Tomas Brandt,gbcapital.fees@demobank,Demo National Bank,Demo-pur,2026-09-10,+44-7700-900302,SYNTHETIC
+SYNACC-2003-0303,RK Traders (prop. Rolf Kessler),rk.traders77@synthpay,Test Payments Bank,Demo-pur,2026-08-28,+44-7700-900300,SYNTHETIC
+SYNACC-2004-0404,Sunrise Enterprises (prop. Victor Rosen),sunrise.enterprises@testpay,Sample Mutual Bank,Demo-pur,2026-10-15,+44-7700-900304,SYNTHETIC
+SYNACC-3001-1001,Sierra Infotech Solutions,sierrainfotech.pay@synthpay,Demo National Bank,Port Example City,2026-07-19,+44-7700-900300,SYNTHETIC
+SYNACC-3002-1002,Paloma Enterprises,paloma.ent@testpay,Test Payments Bank,Port Example City,2026-08-02,+44-7700-900309,SYNTHETIC
+SYNACC-4001-9001,Vision Global Exim Ltd (fictitious),,Demo National Bank,Port Example City,2026-05-30,+44-7700-900211,SYNTHETIC
+SYNACC-5001-7777,P2P crypto merchant (fictitious),p2p.merchant@testpay,Test Payments Bank,Online,2025-12-01,+44-7700-900390,SYNTHETIC
+SYNACC-9001-0007,Anna Weiss,anna1@demobank,Test Payments Bank,North Demo City,2022-05-15,+44-7700-900748,SYNTHETIC
+SYNACC-9002-0014,Viktor Sandler,viktor2@demobank,Demo National Bank,East Sample City,2021-09-14,+44-7700-900656,SYNTHETIC
+SYNACC-9003-0021,Fresh Mart Grocers,fresh3@demobank,Demo National Bank,Sample City,2016-07-14,+44-7700-900856,SYNTHETIC
+SYNACC-9004-0028,City Electricals,city4@demobank,Sample Mutual Bank,East Sample City,2023-07-12,+44-7700-900882,SYNTHETIC
+SYNACC-9005-0035,Rebecca Lund,rebecca5@demobank,Demo National Bank,Sample City,2023-04-12,+44-7700-900872,SYNTHETIC
+SYNACC-9006-0042,Orchard Medical Store,orchard6@demobank,Test Payments Bank,East Sample City,2013-06-18,+44-7700-900663,SYNTHETIC
+SYNACC-9007-0049,Stefan Duarte,stefan7@demobank,Test Payments Bank,East Sample City,2011-05-16,+44-7700-900641,SYNTHETIC
+SYNACC-9008-0056,Lena Tailors,lena8@demobank,Test Payments Bank,North Demo City,2020-03-16,+44-7700-900859,SYNTHETIC
+SYNACC-9009-0063,Henrik Roos,henrik9@demobank,Sample Mutual Bank,Sample City,2016-06-19,+44-7700-900626,SYNTHETIC
+SYNACC-9010-0070,Green Leaf Cafe,green10@demobank,Test Payments Bank,North Demo City,2010-08-15,+44-7700-900896,SYNTHETIC
+SYNACC-9011-0077,Paolo Sorel,paolo11@demobank,Demo National Bank,North Demo City,2013-02-18,+44-7700-900709,SYNTHETIC
+SYNACC-9012-0084,Nora Bell,nora12@demobank,Demo National Bank,East Sample City,2015-01-14,+44-7700-900632,SYNTHETIC

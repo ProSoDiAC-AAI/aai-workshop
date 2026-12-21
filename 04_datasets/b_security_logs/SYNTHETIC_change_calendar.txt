@@ -1,0 +1,6 @@
+[SYNTHETIC TRAINING DATA - fictitious organisation 'Northwind Pay data centre (NWDC)'. Not real logs. Not evidence.]
+
+NWDC IT Change Calendar (extract)
+- CHG-2026-1182: Weekly authorised vulnerability scan from 10.10.5.5, 18 Nov 2026 03:00-03:30 HQT, owner: IT-Sec team. Expected: port probes and web probes from 10.10.5.5 (User-Agent 'AuthorizedScanner/1.0').
+- CHG-2026-1175: Nightly backup BKP-01 (10.10.30.20) to FS-01 using service account svc_backup, 23:00 HQT daily.
+- No other changes approved for 17-18 Nov 2026.

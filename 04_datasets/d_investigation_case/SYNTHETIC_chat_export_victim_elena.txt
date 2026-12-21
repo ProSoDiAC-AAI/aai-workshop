@@ -1,0 +1,31 @@
+[SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence.]
+[Export of chat between victim Luca Ferrante (+44-7700-900107) and contact '+44-7700-900211' (saved as 'Elena GB'), produced from victim's phone during examination - see device inventory item EXH-01]
+[Timestamps as shown on victim's phone, HQT, format dd/mm/yy]
+
+12/10/26, 19:02 - +44-7700-900211: Hello Sir, I am Elena from GoldenBull Capital advisory desk. You showed interest in stock market learning ad. Can I add you to our free VIP group?
+12/10/26, 19:10 - Luca Ferrante: Ok madam, what is the fees?
+12/10/26, 19:11 - +44-7700-900211: Group is totally free Sir. Our analyst Mr. Hartmann gives daily tips with 30-40% returns. Many teachers and public employees are earning.
+12/10/26, 19:15 - +44-7700-900211: <Added to group 'GB VIP Profit Club'>
+14/10/26, 10:00 - +44-7700-900211: Sir please install GBTrade Pro from this link: https://gbtradepro.example/app/download (not on play store because it is institutional account)
+14/10/26, 10:45 - Luca Ferrante: Installed. It is asking KYC with ID document and selfie.
+14/10/26, 10:46 - +44-7700-900211: Yes Sir upload, it is safe, regulator registered. Reg no FAKE-INH-000000
+15/10/26, 10:58 - +44-7700-900211: Sir start with small slot EUR 100. Pay to our desk payment handle goldenbull.desk@synthpay. Then it will reflect in app.
+15/10/26, 11:06 - Luca Ferrante: Paid 100. <attached: IMG-20261015-WA0003.jpg>
+15/10/26, 11:30 - +44-7700-900211: Credited Sir! See your dashboard.
+17/10/26, 13:50 - Luca Ferrante: App is showing 132. Can I withdraw some to check?
+17/10/26, 14:21 - +44-7700-900211: Done Sir, 15 withdrawn to your account. You can trust us 100%.
+19/10/26, 18:30 - +44-7700-900211: Sir VIP plan opening tomorrow, minimum 500. Mr. Hartmann will call you.
+20/10/26, 10:31 - Luca Ferrante: Sent 500 to same payment handle.
+23/10/26, 20:05 - +44-7700-900211: Sir big IPO allotment tomorrow, guaranteed 3x listing. Need EUR 1,500 by bank transfer to company account. Details: A/c SYNACC-2002-0202, Demo National Bank, bank code SYNB0000202, name Tomas Brandt (our accounts executive).
+23/10/26, 20:09 - Luca Ferrante: Why account in personal name?
+23/10/26, 20:10 - +44-7700-900211: Sir it is for fast settlement, company account has limit. Don't worry.
+24/10/26, 12:16 - Luca Ferrante: 1,500 sent by bank transfer.
+28/10/26, 16:20 - +44-7700-900233: Luca, Hartmann here. Your margin is low, account will be liquidated. Top up EUR 2,000 immediately to rk.traders77@synthpay.
+28/10/26, 16:41 - Luca Ferrante: Paid 2,000. Please confirm. I have taken loan for this.
+31/10/26, 11:00 - Luca Ferrante: App shows 14,600. I want to withdraw 5,000 for my daughter's admission.
+31/10/26, 11:30 - +44-7700-900211: Sir as per rules 'withdrawal tax' 15% must be paid first. EUR 750 to gbcapital.fees@demobank. Notice sent on your email.
+02/11/26, 09:56 - Luca Ferrante: Paid 750. Now release my money please.
+02/11/26, 10:20 - +44-7700-900211: Sir now compliance team says additional 'anti-money laundering clearance' EUR 1,200 required.
+02/11/26, 10:25 - Luca Ferrante: This is cheating. I will report this to the authorities.
+02/11/26, 10:26 - +44-7700-900211: <This message was deleted>
+02/11/26, 10:27 - System: +44-7700-900211 removed you from 'GB VIP Profit Club'
