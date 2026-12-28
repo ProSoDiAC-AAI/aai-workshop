@@ -63,6 +63,7 @@ The Python labs run on macOS as they are (Python 3.10 or newer). This section wa
    docker compose -f 02_technical_setup/docker-compose.yml --env-file 02_technical_setup/.env up -d
    ```
    Langflow reaches Ollama on the Mac through `host.docker.internal`, which Docker Desktop provides. Import the two flows from `05_workflows/langflow/` in the Langflow interface (see `05_workflows/README.md`).
+   Note: with the small `qwen2.5:3b` model the Lab 3 flow can be unreliable (it may refuse although the answer is in the retrieved extracts, or contradict itself). This is a model-size limit, not a setup error. If your machine has enough memory, run `ollama pull qwen2.5:7b` and select it in the Agent node, then compare the answers.
 4. **Notebooks (optional).** `jupyter lab` from inside the activated environment, then open the files in `06_python_labs/notebooks/`.
 5. **Check before the session.**
    ```bash

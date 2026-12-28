@@ -28,8 +28,10 @@ services:
       - LANGFLOW_SECRET_KEY=${LANGFLOW_SECRET_KEY:?set LANGFLOW_SECRET_KEY in .env}
       - LANGFLOW_CONFIG_DIR=/app/langflow
       - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}   # fallback used by Ollama models/embeddings
+      - LANGFLOW_SSRF_ALLOWED_HOSTS=host.docker.internal   # Langflow blocks private IPs (SSRF protection); this allows the Ollama on the host
     volumes:
       - langflow-data:/app/langflow
+      - langflow-home:/app/data   # Knowledge Base storage lives here: without this volume it is lost when the container is recreated
       - ../05_workflows:/app/workflows:ro
       - ../04_datasets/e_sop_corpus:/app/sop_corpus:ro
     extra_hosts:
@@ -83,5 +85,6 @@ services:
 volumes:
   langflow-postgres:
   langflow-data:
+  langflow-home:
   ollama:
   flowise-data:
