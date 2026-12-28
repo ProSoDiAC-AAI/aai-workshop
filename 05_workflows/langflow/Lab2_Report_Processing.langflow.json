@@ -575,7 +575,7 @@
         "data": {
           "id": "undefined-Ua7t1",
           "node": {
-            "description": "# Lab 2 - Customer Report Processing (SYNTHETIC)\n\n1. Open **LLM** node: choose your model (Ollama qwen2.5:3b at http://host.docker.internal:11434, or an API model).\n2. Click **Playground**, paste a customer report from `04_datasets/a_complaints/SYNTHETIC_sample_report_for_lab2.txt`.\n3. Check the JSON: category, priority, identifiers, missing info.\n4. Edit the **Report Triage Instructions** prompt and test again.\n\n**The analyst decides. AI output is not evidence.**",
+            "description": "# Lab 2 - Customer Report Processing (SYNTHETIC)\n\n1. Open **LLM** node: choose your model (Ollama qwen2.5:7b at http://host.docker.internal:11434, or an API model).\n2. Click **Playground**, paste a customer report from `04_datasets/a_complaints/SYNTHETIC_sample_report_for_lab2.txt`.\n3. Check the JSON: category, priority, identifiers, missing info.\n4. Edit the **Report Triage Instructions** prompt and test again.\n\n**The analyst decides. AI output is not evidence.**",
             "display_name": "",
             "documentation": "",
             "i18n_key": "template_notes.basic_prompting.bd8ff52b",
@@ -612,7 +612,7 @@
         "data": {
           "id": "note-Px1sq",
           "node": {
-            "description": "# Lab 2 - Customer Report Processing (SYNTHETIC)\n\n1. Open **LLM** node: choose your model (Ollama qwen2.5:3b at http://host.docker.internal:11434, or an API model).\n2. Click **Playground**, paste a customer report from `04_datasets/a_complaints/SYNTHETIC_sample_report_for_lab2.txt`.\n3. Check the JSON: category, priority, identifiers, missing info.\n4. Edit the **Report Triage Instructions** prompt and test again.\n\n**The analyst decides. AI output is not evidence.**",
+            "description": "# Lab 2 - Customer Report Processing (SYNTHETIC)\n\n1. Open **LLM** node: choose your model (Ollama qwen2.5:7b at http://host.docker.internal:11434, or an API model).\n2. Click **Playground**, paste a customer report from `04_datasets/a_complaints/SYNTHETIC_sample_report_for_lab2.txt`.\n3. Check the JSON: category, priority, identifiers, missing info.\n4. Edit the **Report Triage Instructions** prompt and test again.\n\n**The analyst decides. AI output is not evidence.**",
             "display_name": "",
             "documentation": "",
             "i18n_key": "template_notes.basic_prompting.cd87cff6",
@@ -970,7 +970,7 @@
             "conditional_paths": [],
             "custom_fields": {},
             "description": "Runs a language model given a specified provider.",
-            "display_name": "LLM (Ollama qwen2.5:3b - change in Model)",
+            "display_name": "LLM (Ollama qwen2.5:7b - change in Model)",
             "documentation": "https://docs.langflow.org/components-models",
             "edited": false,
             "field_order": [
@@ -1210,7 +1210,7 @@
                 "type": "model",
                 "value": [
                   {
-                    "name": "qwen2.5:3b",
+                    "name": "qwen2.5:7b",
                     "provider": "Ollama",
                     "metadata": {}
                   }

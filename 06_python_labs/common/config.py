@@ -2,7 +2,7 @@
 
 LLM_PROVIDER   mock | ollama | openai      (default: mock - works fully offline, no model needed)
 LLM_BASE_URL   OpenAI-compatible endpoint  (default for ollama: http://localhost:11434/v1)
-LLM_MODEL      model name                  (default for ollama: qwen2.5:3b; REQUIRED for openai)
+LLM_MODEL      model name                  (default for ollama: qwen2.5:7b; REQUIRED for openai)
 LLM_API_KEY    API key                     (not needed for ollama/mock)
 EMBED_PROVIDER none | ollama | openai      (default: none = keyword BM25 retrieval)
 EMBED_MODEL    embedding model             (default for ollama: nomic-embed-text)
@@ -30,7 +30,7 @@ _load_dotenv()
 def settings():
     p = os.getenv("LLM_PROVIDER", "mock").lower()
     base = os.getenv("LLM_BASE_URL") or ("http://localhost:11434/v1" if p == "ollama" else "https://api.openai.com/v1")
-    model = os.getenv("LLM_MODEL") or ("qwen2.5:3b" if p == "ollama" else ("mock-llm" if p == "mock" else ""))
+    model = os.getenv("LLM_MODEL") or ("qwen2.5:7b" if p == "ollama" else ("mock-llm" if p == "mock" else ""))
     ep = os.getenv("EMBED_PROVIDER", "none").lower()
     ebase = os.getenv("EMBED_BASE_URL") or base if ep != "none" else ""
     if ep == "ollama" and not os.getenv("EMBED_BASE_URL"):

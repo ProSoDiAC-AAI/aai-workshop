@@ -14,7 +14,7 @@ ollama -v
 #   Environment="OLLAMA_NUM_PARALLEL=2"
 #   Environment="OLLAMA_KEEP_ALIVE=2h"
 # then: sudo systemctl daemon-reload && sudo systemctl restart ollama
-if ollama pull qwen2.5:3b && ollama pull nomic-embed-text; then
+if ollama pull qwen2.5:7b && ollama pull nomic-embed-text; then
   echo "Models pulled from the Ollama registry."
 else
   echo "Registry pull failed - use side-loading: ./download_models_gguf.sh then ./sideload_models.sh"

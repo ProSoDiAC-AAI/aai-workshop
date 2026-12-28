@@ -25,7 +25,7 @@ LLM_PROVIDER=mock python -m pytest -q tests
 LLM_PROVIDER=mock python lab1_basic_agent.py --demo
 ```
 
-`LLM_PROVIDER` is `mock` (stub model, offline), `ollama` (local, default `qwen2.5:3b`) or `openai` (any OpenAI-compatible API). Copy `.env.example` to `.env` to configure. Run `python 02_technical_setup/scripts/preflight_check.py` on each laptop before the session.
+`LLM_PROVIDER` is `mock` (stub model, offline), `ollama` (local, default `qwen2.5:7b`) or `openai` (any OpenAI-compatible API). Copy `.env.example` to `.env` to configure. Run `python 02_technical_setup/scripts/preflight_check.py` on each laptop before the session.
 
 ## Labs
 
@@ -53,17 +53,17 @@ The Python labs run on macOS as they are (Python 3.10 or newer). This section wa
    ```bash
    brew install ollama        # or download the Ollama app from ollama.com
    ollama serve &             # not needed if you use the app
-   ollama pull qwen2.5:3b
+   ollama pull qwen2.5:7b
    ollama pull nomic-embed-text
    ```
-   Then in `06_python_labs/.env` set `LLM_PROVIDER=ollama` (and `EMBED_PROVIDER=ollama` to use embeddings instead of keyword search). On Apple Silicon the 3B model runs on the built-in GPU.
+   Then in `06_python_labs/.env` set `LLM_PROVIDER=ollama` (and `EMBED_PROVIDER=ollama` to use embeddings instead of keyword search). On Apple Silicon the 7B model runs on the built-in GPU (16 GB of memory recommended).
 3. **Langflow for Lab 2 (optional).** Install Docker Desktop, then:
    ```bash
    cp 02_technical_setup/compose.env.example 02_technical_setup/.env   # edit the passwords
    docker compose -f 02_technical_setup/docker-compose.yml --env-file 02_technical_setup/.env up -d
    ```
    Langflow reaches Ollama on the Mac through `host.docker.internal`, which Docker Desktop provides. Import the two flows from `05_workflows/langflow/` in the Langflow interface (see `05_workflows/README.md`).
-   Note: with the small `qwen2.5:3b` model the Lab 3 flow can be unreliable (it may refuse although the answer is in the retrieved extracts, or contradict itself). This is a model-size limit, not a setup error. If your machine has enough memory, run `ollama pull qwen2.5:7b` and select it in the Agent node, then compare the answers.
+   Default model: `qwen2.5:7b` (about 4.7 GB; 16 GB of RAM recommended). **To switch to the smaller 3B model** (8 GB machines): run `ollama pull qwen2.5:3b`, then `export LLM_MODEL=qwen2.5:3b` before the labs (or set `LLM_MODEL=qwen2.5:3b` in `06_python_labs/.env`); in Langflow open the Agent / LLM node and pick `qwen2.5:3b` in the model list. Switch back by removing the variable. Expect the Lab 3 flow to be unreliable with the 3B model: it may refuse although the answer is in the retrieved extracts, or contradict itself. This is a model-size limit, not a setup error.
 4. **Notebooks (optional).** `jupyter lab` from inside the activated environment, then open the files in `06_python_labs/notebooks/`.
 5. **Check before the session.**
    ```bash

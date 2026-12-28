@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# NOTE: still 3B. The default model is now qwen2.5:7b: for offline use fetch its GGUF (split in 2 files) and adapt this script; not tested.
 # Download the course models as GGUF files (about 2.3 GB) for offline side-loading / USB kits.
 set -euo pipefail
 DEST="$(cd "$(dirname "$0")/.." && pwd)/models"; mkdir -p "$DEST"; cd "$DEST"

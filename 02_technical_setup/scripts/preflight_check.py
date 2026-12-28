@@ -54,9 +54,9 @@ def main():
     rec("PASS" if free > 5 else "WARN", "free disk space", f"{free:.1f} GB (5 GB+ recommended with a local model)")
     try:
         mem = os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 1e9
-        rec("PASS" if mem >= 8 else "WARN", "RAM", f"{mem:.1f} GB (8 GB+ for a local 3B model, 16 GB recommended)")
+        rec("PASS" if mem >= 12 else "WARN", "RAM", f"{mem:.1f} GB (16 GB recommended for the default 7B model; with 8 GB use LLM_MODEL=qwen2.5:3b)")
     except (ValueError, AttributeError, OSError):
-        rec("INFO", "RAM", "not measurable on this OS - check manually (8 GB+ for a local 3B model)")
+        rec("INFO", "RAM", "not measurable on this OS - check manually (16 GB recommended for the default 7B model)")
 
     # 4. LLM endpoint
     from common.config import settings

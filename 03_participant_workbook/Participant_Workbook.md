@@ -49,7 +49,7 @@ You are an analyst at **Northwind Pay**. The FSO team receives customer fraud re
 
 ```bash
 LLM_PROVIDER=mock    python lab1_basic_agent.py --demo   # offline, deterministic, no model needed
-LLM_PROVIDER=ollama  python lab1_basic_agent.py --demo   # local model (for example qwen2.5:3b)
+LLM_PROVIDER=ollama  python lab1_basic_agent.py --demo   # local model (for example qwen2.5:7b)
 LLM_PROVIDER=openai  python lab1_basic_agent.py --demo   # hosted API model, if your facilitator provides a key
 ```
 
